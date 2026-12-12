@@ -40,4 +40,4 @@ if st.button("Hitung", type="primary", use_container_width=True):
             st.success(f"Hasil: **{hasil:g}**")
     elif operasi == "Pangkat (^)":
         hasil = angka1 ** angka2
-        st.success(f"Hasil: **{hasil:r}**")
+        st.success(f"Hasil: **{hasil:g}**")
